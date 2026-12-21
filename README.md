@@ -75,6 +75,8 @@ I build software with **AI at its core**: **agents**, **RAG** and **automations*
   </tbody>
 </table>
 
+<p><b>🧰 Tooling:</b> <a href="https://github.com/Sorianoom/cabina-harness"><b>cabina-harness</b></a>, my Claude Code harness (side pane, mod switchboard and per-project memory skills), and <a href="https://github.com/Sorianoom/herdr-glass"><b>herdr-glass</b></a>, a glass theme for the Herdr terminal app.</p>
+
 <p><b>🔒 Private, in progress:</b> <b>VBrain</b>, a governed second brain with AI agents (my Master's thesis), and <b>ViMaker</b>, a multi-agent platform that produces and publishes YouTube videos.</p>
 
 <hr />
