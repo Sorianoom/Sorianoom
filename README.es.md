@@ -75,6 +75,8 @@ Desarrollo software con **la IA en el centro**: **agentes**, **RAG** y **automat
   </tbody>
 </table>
 
+<p><b>🧰 Herramientas:</b> <a href="https://github.com/Sorianoom/cabina-harness"><b>cabina-harness</b></a>, mi harness para Claude Code (panel lateral, interruptores de mods y skills de memoria por proyecto), y <a href="https://github.com/Sorianoom/herdr-glass"><b>herdr-glass</b></a>, un tema tipo cristal para la app de terminales Herdr.</p>
+
 <p><b>🔒 Privados, en desarrollo:</b> <b>VBrain</b>, un segundo cerebro gobernado con agentes de IA (mi TFM), y <b>ViMaker</b>, una plataforma multiagente que produce y publica vídeos en YouTube.</p>
 
 <hr />
