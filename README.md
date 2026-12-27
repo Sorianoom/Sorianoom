@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mariosorianoom"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
   <a href="https://sorianoom.github.io/futsal-stats/"><img src="assets/btn-futsal.svg" alt="Try futsal-stats live" height="42"></a>&nbsp;
-  <a href="https://sorianoom.github.io/TFG/"><img src="assets/btn-thesis.svg" alt="Explore the thesis" height="42"></a>
+  <a href="https://sorianoom.github.io/NetFlow-LLM/"><img src="assets/btn-thesis.svg" alt="Explore the thesis" height="42"></a>
 </p>
 
 <p align="center"><b>English</b> · <a href="https://github.com/Sorianoom/Sorianoom/blob/main/README.es.md">Español</a></p>
@@ -20,8 +20,8 @@ Everyone calls me Sori. I build software with **AI at its core**: **agents**, **
 Each screen is a real project. Open any of them.
 
 <p align="center"><a href="https://github.com/Sorianoom/futsal-stats"><img src="assets/futsal-stats.svg" alt="Futsal Stats: live match stats from the bench. Works offline, one tap per goal." width="100%"></a></p>
-<p align="center"><a href="https://github.com/Sorianoom/agente-nutricional"><img src="assets/nutri.svg" alt="Nutri: Claude agents that plan your meals and ask before they write." width="100%"></a></p>
-<p align="center"><a href="https://github.com/Sorianoom/TFG"><img src="assets/tfg.svg" alt="NetFlow × LLMs: spots attacks in network traffic and explains why. My bachelor’s thesis." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/Nutri"><img src="assets/nutri.svg" alt="Nutri: Claude agents that plan your meals and ask before they write." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/NetFlow-LLM"><img src="assets/tfg.svg" alt="NetFlow × LLMs: spots attacks in network traffic and explains why. My bachelor’s thesis." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/cabina.svg" alt="Cabina: keeps every Claude Code session organised, with its context, tasks and memory." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/herdr-glass.svg" alt="Herdr Glass: a glass look for the terminal where the agents work." width="100%"></a></p>
 <p align="center">

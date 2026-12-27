@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mariosorianoom"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
   <a href="https://sorianoom.github.io/futsal-stats/"><img src="assets/btn-futsal.es.svg" alt="Prueba futsal-stats" height="42"></a>&nbsp;
-  <a href="https://sorianoom.github.io/TFG/"><img src="assets/btn-thesis.es.svg" alt="Explora el TFG" height="42"></a>
+  <a href="https://sorianoom.github.io/NetFlow-LLM/"><img src="assets/btn-thesis.es.svg" alt="Explora el TFG" height="42"></a>
 </p>
 
 <p align="center"><a href="https://github.com/Sorianoom/Sorianoom/blob/main/README.md">English</a> · <b>Español</b></p>
@@ -20,8 +20,8 @@ Todo el mundo me llama Sori. Desarrollo software con **la IA en el centro**: **a
 Cada pantalla es un proyecto real. Entra en el que quieras.
 
 <p align="center"><a href="https://github.com/Sorianoom/futsal-stats"><img src="assets/futsal-stats.es.svg" alt="Futsal Stats: estadísticas en directo desde el banquillo. Sin conexión, a un toque." width="100%"></a></p>
-<p align="center"><a href="https://github.com/Sorianoom/agente-nutricional"><img src="assets/nutri.es.svg" alt="Nutri: agentes de Claude que planifican tus comidas y preguntan antes de guardar." width="100%"></a></p>
-<p align="center"><a href="https://github.com/Sorianoom/TFG"><img src="assets/tfg.es.svg" alt="NetFlow × LLMs: detecta ataques en el tráfico de red y explica por qué lo son. Mi TFG." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/Nutri"><img src="assets/nutri.es.svg" alt="Nutri: agentes de Claude que planifican tus comidas y preguntan antes de guardar." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/NetFlow-LLM"><img src="assets/tfg.es.svg" alt="NetFlow × LLMs: detecta ataques en el tráfico de red y explica por qué lo son. Mi TFG." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/cabina.es.svg" alt="Cabina: mantiene en orden cada sesión de Claude Code, con sus tareas y su memoria." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/herdr-glass.es.svg" alt="Herdr Glass: aspecto de cristal para la terminal donde trabajan los agentes." width="100%"></a></p>
 <p align="center">
