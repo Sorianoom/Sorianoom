@@ -1,52 +1,34 @@
-<p align="center">
-  <img src="assets/hero.es.svg" alt="Mario Soriano, AI Engineer en Granada. Pizarra táctica de futsal animada donde cinco proyectos se pasan el balón y marcan." width="100%">
-</p>
+<p align="center"><img src="assets/hero.es.svg" alt="Mario Soriano. Construyo productos de IA que la gente usa. Pantallas de cinco proyectos vuelan hacia la cámara." width="100%"></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mariosorianoom"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://sorianoom.github.io/futsal-stats/"><img src="https://img.shields.io/badge/Prueba_futsal--stats-1d4ed8?style=for-the-badge" alt="Prueba futsal-stats"></a>
-  <a href="https://sorianoom.github.io/TFG/"><img src="https://img.shields.io/badge/Explora_el_TFG-0e7490?style=for-the-badge" alt="Explora el TFG"></a>
+  <a href="https://www.linkedin.com/in/mariosorianoom"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
+  <a href="https://sorianoom.github.io/futsal-stats/"><img src="assets/btn-futsal.es.svg" alt="Prueba futsal-stats" height="42"></a>&nbsp;
+  <a href="https://sorianoom.github.io/TFG/"><img src="assets/btn-thesis.es.svg" alt="Explora el TFG" height="42"></a>
 </p>
 
 <p align="center"><a href="https://github.com/Sorianoom/Sorianoom/blob/main/README.md">English</a> · <b>Español</b></p>
 
-Desarrollo software con **la IA en el centro**: **agentes**, **RAG** y **automatizaciones** que llegan a producción y usa gente real. También cuido la parte menos vistosa: **tests**, **CI**, modelos de datos claros y documentación con la que cualquiera puede arrancar el proyecto.
+Todo el mundo me llama Sori. Desarrollo software con **la IA en el centro**: **agentes**, **RAG** y **automatizaciones** que llegan a producción y usa gente real. También cuido la parte menos vistosa: **tests**, **CI**, modelos de datos claros y documentación con la que cualquiera puede arrancar el proyecto.
 
 - **Ahora:** AI Engineer en **Greening Group**, creando herramientas internas y automatizaciones con LLMs.
 - **Formación:** Máster en Inteligencia Artificial (**UNIR**, 2026-27). Ingeniería Informática (**Universidad de Granada**).
 - **Antes:** Data Governance Consultant en **Cívica** (Informatica Axon/EDC, PowerCenter, Teradata).
 - **Certificación:** Microsoft Azure Fundamentals (`AZ-900`).
 
-## El quinteto titular
+## Pasa dentro
 
-Cada proyecto tiene su papel en la pista. Pulsa una tarjeta para abrir el repo.
+Cada pantalla es un proyecto real. Entra en el que quieras.
 
+<p align="center"><a href="https://github.com/Sorianoom/futsal-stats"><img src="assets/futsal-stats.es.svg" alt="Futsal Stats: estadísticas en directo desde el banquillo. Sin conexión, a un toque." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/agente-nutricional"><img src="assets/nutri.es.svg" alt="Nutri: agentes de Claude que planifican tus comidas y preguntan antes de guardar." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/TFG"><img src="assets/tfg.es.svg" alt="NetFlow × LLMs: detecta ataques en el tráfico de red y explica por qué lo son. Mi TFG." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/cabina.es.svg" alt="Cabina: mantiene en orden cada sesión de Claude Code, con sus tareas y su memoria." width="100%"></a></p>
+<p align="center"><a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/herdr-glass.es.svg" alt="Herdr Glass: aspecto de cristal para la terminal donde trabajan los agentes." width="100%"></a></p>
 <p align="center">
-  <a href="https://github.com/Sorianoom/futsal-stats"><img src="assets/card-futsal-stats.es.webp" alt="Futsal Stats, dorsal 9: estadísticas en directo desde el banquillo" width="49%"></a>
-  <a href="https://github.com/Sorianoom/agente-nutricional"><img src="assets/card-nutri.es.webp" alt="Nutri, dorsal 7: agentes de Claude que planifican comidas y preguntan antes de escribir" width="49%"></a>
-  <a href="https://github.com/Sorianoom/TFG"><img src="assets/card-tfg.es.webp" alt="NetFlow × LLMs, dorsal 1: detecta ataques en el tráfico de red y explica por qué" width="49%"></a>
-  <a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/card-cabina.es.webp" alt="Cabina, dorsal 4: mantiene en orden cada sesión de Claude Code" width="49%"></a>
-  <a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/card-herdr-glass.es.webp" alt="Herdr Glass, dorsal 10: aspecto de cristal para la terminal" width="49%"></a>
-  <img src="assets/card-bench.es.webp" alt="En el banquillo, privados y en desarrollo: VBrain y ViMaker" width="49%">
+  <img src="assets/vbrain.es.svg" alt="VBrain: un segundo cerebro gobernado, con agentes de IA. Mi TFM. Privado, en desarrollo." width="49%">
+  <img src="assets/vimaker.es.svg" alt="ViMaker: un estudio multiagente que produce y publica vídeos en YouTube. Privado, en desarrollo." width="49%">
 </p>
 
 ## Tecnologías
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Claude_Agent_SDK-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Agent SDK" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG_·_pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="RAG with pgvector" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=python,ts,js,bash,pytorch,sklearn" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,htmx" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=postgres,docker,azure,githubactions,linux,git" />
-</div>
-
-<p align="center"><sub>También: SQLAlchemy · uv · pytest · Teradata · Informatica</sub></p>
-
-<p align="center">¿Construyes algo con agentes? <a href="https://www.linkedin.com/in/mariosorianoom">Pásame el balón</a>.</p>
+<p align="center"><img src="assets/stack.svg" alt="Tecnologías: Claude, Claude Agent SDK, MCP, LangGraph, LangChain, RAG with pgvector, PyTorch, scikit-learn, Python, TypeScript, FastAPI, Next.js, React, Tailwind, HTMX, PostgreSQL, Docker, Azure, GitHub Actions, Linux" width="100%"></p>
