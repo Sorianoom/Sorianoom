@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" alt="Mario Soriano. I build AI products people use. Screens from five projects fly towards the viewer." width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="Mario Soriano. I build AI products people use. Screens from seven projects fly towards the viewer." width="100%"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mariosorianoom"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
@@ -17,17 +17,16 @@ Everyone calls me Sori. I build software with **AI at its core**: **agents**, **
 
 ## Step inside
 
-Each screen is a real project. Open any of them.
+Each screen is a real project. Open any of them; ViMaker and Studio Move keep their code private.
 
 <p align="center"><a href="https://github.com/Sorianoom/futsal-stats"><img src="assets/futsal-stats.svg" alt="Futsal Stats: live match stats from the bench. Works offline, one tap per goal." width="100%"></a></p>
+<p align="center"><img src="assets/vimaker.svg" alt="ViMaker: takes a YouTube video from idea to upload, and a person approves each one. Private code." width="100%"></p>
 <p align="center"><a href="https://github.com/Sorianoom/Nutri"><img src="assets/nutri.svg" alt="Nutri: Claude agents that plan your meals and ask before they write." width="100%"></a></p>
+<p align="center"><img src="assets/studio-move.svg" alt="Studio Move: runs a fitness studio, with clients, classes, payments and reminders. Client work, private code." width="100%"></p>
 <p align="center"><a href="https://github.com/Sorianoom/NetFlow-LLM"><img src="assets/tfg.svg" alt="NetFlow × LLMs: spots attacks in network traffic and explains why. My bachelor’s thesis." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/cabina.svg" alt="Cabina: keeps every Claude Code session organised, with its context, tasks and memory." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/herdr-glass.svg" alt="Herdr Glass: a glass look for the terminal where the agents work." width="100%"></a></p>
-<p align="center">
-  <img src="assets/vbrain.svg" alt="VBrain: a governed second brain with AI agents. My master’s thesis. Private, in progress." width="49%">
-  <img src="assets/vimaker.svg" alt="ViMaker: a multi-agent studio that produces and publishes YouTube videos. Private, in progress." width="49%">
-</p>
+<p align="center"><img src="assets/vbrain.svg" alt="VBrain: a governed second brain with AI agents. My master’s thesis. Private, in progress." width="100%"></p>
 
 ## Tech stack
 
