@@ -3,7 +3,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mariosorianoom"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
   <a href="https://sorianoom.github.io/futsal-stats/"><img src="assets/btn-futsal.es.svg" alt="Prueba futsal-stats" height="42"></a>&nbsp;
-  <a href="https://sorianoom.github.io/NetFlow-LLM/"><img src="assets/btn-thesis.es.svg" alt="Explora el TFG" height="42"></a>
+  <a href="https://sorianoom.github.io/NetFlow-LLM/"><img src="assets/btn-thesis.es.svg" alt="Explora el TFG" height="42"></a>&nbsp;
+  <a href="https://sorianoom.github.io/parchis-ai/"><img src="assets/btn-parchis.es.svg" alt="Juega al parchís" height="42"></a>
 </p>
 
 <p align="center"><a href="https://github.com/Sorianoom/Sorianoom/blob/main/README.md">English</a> · <b>Español</b></p>
@@ -27,6 +28,17 @@ Cada pantalla es un proyecto real. Entra en el que quieras; el código de ViMake
 <p align="center"><a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/cabina.es.svg" alt="Cabina: mantiene en orden cada sesión de Claude Code, con sus tareas y su memoria." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/herdr-glass.es.svg" alt="Herdr Glass: aspecto de cristal para la terminal donde trabajan los agentes." width="100%"></a></p>
 <p align="center"><img src="assets/vbrain.es.svg" alt="VBrain: un segundo cerebro gobernado, con agentes de IA. Mi TFM. Privado, en desarrollo." width="100%"></p>
+
+## De la carrera
+
+Prácticas de Ingeniería Informática en la Universidad de Granada, reescritas para que cualquiera pueda probarlas.
+
+<p align="center">
+  <a href="https://github.com/Sorianoom/parchis-ai"><img src="assets/parchis-ai.es.svg" alt="Parchís AI: parchís sin dados contra un motor en C++. Juega en el navegador." width="415"></a>
+  <a href="https://github.com/Sorianoom/etsiit-helper"><img src="assets/etsiit-helper.es.svg" alt="ETSIIT Helper: apunta la cámara a un marcador y un cartel te indica el camino." width="415"></a>
+  <a href="https://github.com/Sorianoom/civitas"><img src="assets/civitas.es.svg" alt="Civitas: compra calles de Granada contra bots, o mira cómo juegan solos." width="415"></a>
+  <a href="https://github.com/Sorianoom/paint-multimedia"><img src="assets/paint-multimedia.es.svg" alt="Paint multimedia: dibuja sobre fotos y retócalas, con filtros que ves al momento." width="415"></a>
+</p>
 
 ## Tecnologías
 

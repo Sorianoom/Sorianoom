@@ -3,7 +3,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mariosorianoom"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
   <a href="https://sorianoom.github.io/futsal-stats/"><img src="assets/btn-futsal.svg" alt="Try futsal-stats live" height="42"></a>&nbsp;
-  <a href="https://sorianoom.github.io/NetFlow-LLM/"><img src="assets/btn-thesis.svg" alt="Explore the thesis" height="42"></a>
+  <a href="https://sorianoom.github.io/NetFlow-LLM/"><img src="assets/btn-thesis.svg" alt="Explore the thesis" height="42"></a>&nbsp;
+  <a href="https://sorianoom.github.io/parchis-ai/"><img src="assets/btn-parchis.svg" alt="Play Parchís" height="42"></a>
 </p>
 
 <p align="center"><b>English</b> · <a href="https://github.com/Sorianoom/Sorianoom/blob/main/README.es.md">Español</a></p>
@@ -27,6 +28,17 @@ Each screen is a real project. Open any of them; ViMaker and Studio Move keep th
 <p align="center"><a href="https://github.com/Sorianoom/cabina-harness"><img src="assets/cabina.svg" alt="Cabina: keeps every Claude Code session organised, with its context, tasks and memory." width="100%"></a></p>
 <p align="center"><a href="https://github.com/Sorianoom/herdr-glass"><img src="assets/herdr-glass.svg" alt="Herdr Glass: a glass look for the terminal where the agents work." width="100%"></a></p>
 <p align="center"><img src="assets/vbrain.svg" alt="VBrain: a governed second brain with AI agents. My master’s thesis. Private, in progress." width="100%"></p>
+
+## From university
+
+Coursework from my Computer Engineering degree at the University of Granada, rewritten so anyone can run it.
+
+<p align="center">
+  <a href="https://github.com/Sorianoom/parchis-ai"><img src="assets/parchis-ai.svg" alt="Parchís AI: parchís with no dice against a C++ engine. Play it in your browser." width="415"></a>
+  <a href="https://github.com/Sorianoom/etsiit-helper"><img src="assets/etsiit-helper.svg" alt="ETSIIT Helper: point the camera at a marker and a sign shows you the way." width="415"></a>
+  <a href="https://github.com/Sorianoom/civitas"><img src="assets/civitas.svg" alt="Civitas: a property game on the streets of Granada, with bots as rivals." width="415"></a>
+  <a href="https://github.com/Sorianoom/paint-multimedia"><img src="assets/paint-multimedia.svg" alt="Paint multimedia: draw on photos and retouch them, with filters you see live." width="415"></a>
+</p>
 
 ## Tech stack
 
